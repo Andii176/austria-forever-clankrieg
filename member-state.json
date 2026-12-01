@@ -1,24 +1,54 @@
 {
   "last_week": "s_138-4",
   "members": {
-    "8Y9ULRGY8": {
+    "VPLR8G9RV": {
       "new": true,
       "since": "s_134-3",
       "first_seen": "s_136-3",
       "estimated": true,
       "join_kind": "longstanding",
-      "name": "Equick",
+      "name": "ynsclk",
+      "previous_names": [],
+      "role": "coLeader"
+    },
+    "P8GPU0U0": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "brusetta",
+      "previous_names": [],
+      "role": "coLeader"
+    },
+    "CCJV028QU": {
+      "new": true,
+      "since": "s_136-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "name": "wolverine",
       "previous_names": [],
       "role": "elder"
     },
-    "PPRC0VCLG": {
+    "VJYR0CCU2": {
       "new": true,
-      "since": "s_135-5",
+      "since": "s_134-3",
       "first_seen": "s_136-3",
       "estimated": true,
-      "name": "slob",
+      "join_kind": "longstanding",
+      "name": "Andi176",
       "previous_names": [],
-      "role": "elder"
+      "role": "leader"
+    },
+    "2C22JQL2": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "AustrianEvil",
+      "previous_names": [],
+      "role": "coLeader"
     },
     "L2PQC088U": {
       "new": true,
@@ -30,6 +60,61 @@
       "previous_names": [],
       "role": "member"
     },
+    "8PJY0CYR8": {
+      "new": true,
+      "since": "s_138-2",
+      "first_seen": "s_138-1",
+      "estimated": true,
+      "previous_names": [],
+      "name": "Colinokino",
+      "role": "elder"
+    },
+    "V2Y2RCRP0": {
+      "new": true,
+      "since": "s_138-3",
+      "first_seen": "s_138-2",
+      "estimated": true,
+      "previous_names": [],
+      "name": "mohannad",
+      "role": "member"
+    },
+    "RQJRQU09G": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "Goltoro",
+      "previous_names": [],
+      "role": "member"
+    },
+    "UVJGVQ8VG": {
+      "new": true,
+      "since": "s_137-3",
+      "first_seen": "s_137-2",
+      "estimated": true,
+      "previous_names": [],
+      "name": "Clasher",
+      "role": "member"
+    },
+    "2GC89L0Y": {
+      "new": true,
+      "since": "s_137-4",
+      "first_seen": "s_137-3",
+      "estimated": true,
+      "previous_names": [],
+      "name": "KenzoDayi",
+      "role": "elder"
+    },
+    "V2P8CJ00Y": {
+      "new": true,
+      "since": "s_137-3",
+      "first_seen": "s_137-2",
+      "estimated": true,
+      "previous_names": [],
+      "name": "langosch",
+      "role": "member"
+    },
     "2J08GVQ20": {
       "new": true,
       "since": "s_134-3",
@@ -37,6 +122,80 @@
       "estimated": true,
       "join_kind": "longstanding",
       "name": "PrinceRaimi",
+      "previous_names": [],
+      "role": "elder"
+    },
+    "J9U029LVC": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "Talha",
+      "previous_names": [],
+      "role": "member"
+    },
+    "P2Y80G28R": {
+      "new": true,
+      "since": "s_137-1",
+      "first_seen": "s_136-4",
+      "estimated": true,
+      "previous_names": [],
+      "name": "Gfb1907",
+      "role": "member"
+    },
+    "8U2UPVJR": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "MonkeyD.Ruffy",
+      "previous_names": [],
+      "role": "member"
+    },
+    "P2RVPU98": {
+      "new": true,
+      "since": null,
+      "first_seen": "s_138-4",
+      "estimated": true,
+      "previous_names": [],
+      "name": "Prinz of BelAir",
+      "role": "member"
+    },
+    "YYYLVYL29": {
+      "new": true,
+      "since": "s_136-2",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "name": "-_-",
+      "previous_names": [],
+      "role": "member"
+    },
+    "8Y9G2CJJ": {
+      "new": true,
+      "since": "s_136-1",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "name": "DaneiBPM",
+      "previous_names": [],
+      "role": "member"
+    },
+    "U0L2QLY89": {
+      "new": true,
+      "since": "s_138-3",
+      "first_seen": "s_138-2",
+      "estimated": true,
+      "previous_names": [],
+      "name": "Slyxzz❤️Golem",
+      "role": "member"
+    },
+    "J0V0UUYVG": {
+      "new": true,
+      "since": "s_136-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "name": "ck",
       "previous_names": [],
       "role": "elder"
     },
@@ -50,43 +209,43 @@
       "previous_names": [],
       "role": "elder"
     },
-    "2GC89L0Y": {
+    "22P09PRCV": {
       "new": true,
-      "since": "s_137-4",
-      "first_seen": "s_137-3",
-      "estimated": true,
-      "previous_names": [],
-      "name": "KenzoDayi",
-      "role": "elder"
-    },
-    "P0RV9V9JQ": {
-      "new": true,
-      "since": "s_137-2",
-      "first_seen": "s_137-1",
-      "estimated": true,
-      "previous_names": [],
-      "name": "Franky",
-      "role": "coLeader"
-    },
-    "P8GPU0U0": {
-      "new": true,
-      "since": "s_134-3",
+      "since": "s_135-5",
       "first_seen": "s_136-3",
       "estimated": true,
-      "join_kind": "longstanding",
-      "name": "brusetta",
-      "previous_names": [],
-      "role": "coLeader"
-    },
-    "8U2UPVJR": {
-      "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "join_kind": "longstanding",
-      "name": "MonkeyD.Ruffy",
+      "name": "m4di",
       "previous_names": [],
       "role": "member"
+    },
+    "P92CRCG2J": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "Electroboy",
+      "previous_names": [],
+      "role": "coLeader"
+    },
+    "GPGRCP0C9": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "Vollpfosten",
+      "previous_names": [],
+      "role": "member"
+    },
+    "LPGPRPRL8": {
+      "new": true,
+      "since": "s_136-2",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "name": "mourise",
+      "previous_names": [],
+      "role": "coLeader"
     },
     "9RG8RJY9C": {
       "new": true,
@@ -97,32 +256,22 @@
       "name": "Akram",
       "role": "member"
     },
-    "PUV22QRR": {
-      "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "join_kind": "longstanding",
-      "name": "Da Bomba",
-      "previous_names": [],
-      "role": "coLeader"
-    },
-    "9U2QPJUV": {
+    "P2QUC9QPL": {
       "new": true,
       "since": "s_138-4",
       "first_seen": "s_138-3",
       "estimated": true,
       "previous_names": [],
-      "name": "Samy from Miami",
+      "name": "luke4di",
       "role": "member"
     },
-    "GPGRCP0C9": {
+    "L2C2QYYJ": {
       "new": true,
       "since": "s_134-3",
       "first_seen": "s_136-3",
       "estimated": true,
       "join_kind": "longstanding",
-      "name": "Vollpfosten",
+      "name": "samsirapo",
       "previous_names": [],
       "role": "member"
     },
@@ -135,6 +284,26 @@
       "previous_names": [],
       "role": "member"
     },
+    "8Y9ULRGY8": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "Equick",
+      "previous_names": [],
+      "role": "elder"
+    },
+    "PUV22QRR": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "Da Bomba",
+      "previous_names": [],
+      "role": "coLeader"
+    },
     "2C2C9YLYG": {
       "new": true,
       "since": "s_134-3",
@@ -144,6 +313,53 @@
       "name": "Maxi",
       "previous_names": [],
       "role": "elder"
+    },
+    "RJJUQYQVP": {
+      "new": true,
+      "since": "s_136-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "name": "willi",
+      "previous_names": [],
+      "role": "member"
+    },
+    "29LCG08R": {
+      "new": true,
+      "since": "s_137-3",
+      "first_seen": "s_137-2",
+      "estimated": true,
+      "previous_names": [],
+      "name": "Aut_Fabi",
+      "role": "member"
+    },
+    "P0RV9V9JQ": {
+      "new": true,
+      "since": "s_137-2",
+      "first_seen": "s_137-1",
+      "estimated": true,
+      "previous_names": [],
+      "name": "Franky",
+      "role": "coLeader"
+    },
+    "200YPRQ8L8": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "Horus",
+      "previous_names": [],
+      "role": "member"
+    },
+    "C8PV9V8": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "Buschy",
+      "previous_names": [],
+      "role": "member"
     },
     "CR2GQ2LJ8": {
       "new": true,
@@ -155,51 +371,40 @@
       "previous_names": [],
       "role": "elder"
     },
-    "CCJV028QU": {
+    "PPRC0VCLG": {
       "new": true,
-      "since": "s_136-3",
+      "since": "s_135-5",
       "first_seen": "s_136-3",
       "estimated": true,
-      "name": "wolverine",
+      "name": "slob",
       "previous_names": [],
       "role": "elder"
     },
-    "P92CRCG2J": {
+    "20G99LGGRU": {
       "new": true,
       "since": "s_134-3",
       "first_seen": "s_136-3",
       "estimated": true,
       "join_kind": "longstanding",
-      "name": "Electroboy",
+      "name": "Mac",
       "previous_names": [],
       "role": "coLeader"
     },
-    "2C22JQL2": {
+    "9YLQP99YY": {
       "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
+      "since": "s_138-4",
+      "first_seen": "s_138-3",
       "estimated": true,
-      "join_kind": "longstanding",
-      "name": "AustrianEvil",
       "previous_names": [],
-      "role": "coLeader"
-    },
-    "YYYLVYL29": {
-      "new": true,
-      "since": "s_136-2",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "name": "-_-",
-      "previous_names": [],
+      "name": "Ich gib Bombe",
       "role": "member"
     },
-    "J9U029LVC": {
+    "CLYGY2Y00": {
       "new": true,
-      "since": "s_134-3",
+      "since": "s_136-4",
       "first_seen": "s_136-3",
       "estimated": true,
-      "join_kind": "longstanding",
-      "name": "Talha",
+      "name": "henoch",
       "previous_names": [],
       "role": "member"
     },
@@ -213,52 +418,6 @@
       "previous_names": [],
       "role": "elder"
     },
-    "U0L2QLY89": {
-      "new": true,
-      "since": "s_138-3",
-      "first_seen": "s_138-2",
-      "estimated": true,
-      "previous_names": [],
-      "name": "Slyxzz❤️Golem",
-      "role": "member"
-    },
-    "29LCG08R": {
-      "new": true,
-      "since": "s_137-3",
-      "first_seen": "s_137-2",
-      "estimated": true,
-      "previous_names": [],
-      "name": "Aut_Fabi",
-      "role": "member"
-    },
-    "VPLR8G9RV": {
-      "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "join_kind": "longstanding",
-      "name": "ynsclk",
-      "previous_names": [],
-      "role": "coLeader"
-    },
-    "8Y9G2CJJ": {
-      "new": true,
-      "since": "s_136-1",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "name": "DaneiBPM",
-      "previous_names": [],
-      "role": "member"
-    },
-    "22P09PRCV": {
-      "new": true,
-      "since": "s_135-5",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "name": "m4di",
-      "previous_names": [],
-      "role": "member"
-    },
     "VJVV8JLJQ": {
       "new": true,
       "since": "s_134-3",
@@ -269,80 +428,22 @@
       "previous_names": [],
       "role": "elder"
     },
-    "C8PV9V8": {
+    "V8JRUJR00": {
       "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
+      "since": "s_138-3",
+      "first_seen": "s_138-2",
       "estimated": true,
-      "join_kind": "longstanding",
-      "name": "Buschy",
       "previous_names": [],
+      "name": "Donald.Duck",
       "role": "member"
     },
-    "L2C2QYYJ": {
+    "9U2QPJUV": {
       "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "join_kind": "longstanding",
-      "name": "samsirapo",
-      "previous_names": [],
-      "role": "member"
-    },
-    "8PJY0CYR8": {
-      "new": true,
-      "since": "s_138-2",
-      "first_seen": "s_138-1",
+      "since": "s_138-4",
+      "first_seen": "s_138-3",
       "estimated": true,
       "previous_names": [],
-      "name": "Colinokino",
-      "role": "elder"
-    },
-    "CLYGY2Y00": {
-      "new": true,
-      "since": "s_136-4",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "name": "henoch",
-      "previous_names": [],
-      "role": "member"
-    },
-    "VJYR0CCU2": {
-      "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "join_kind": "longstanding",
-      "name": "Andi176",
-      "previous_names": [],
-      "role": "leader"
-    },
-    "RJJUQYQVP": {
-      "new": true,
-      "since": "s_136-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "name": "willi",
-      "previous_names": [],
-      "role": "member"
-    },
-    "UVJGVQ8VG": {
-      "new": true,
-      "since": "s_137-3",
-      "first_seen": "s_137-2",
-      "estimated": true,
-      "previous_names": [],
-      "name": "Clasher",
-      "role": "member"
-    },
-    "RQJRQU09G": {
-      "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "join_kind": "longstanding",
-      "name": "Goltoro",
-      "previous_names": [],
+      "name": "Samy from Miami",
       "role": "member"
     },
     "Q2JG08C8": {
@@ -355,33 +456,6 @@
       "previous_names": [],
       "role": "elder"
     },
-    "V2P8CJ00Y": {
-      "new": true,
-      "since": "s_137-3",
-      "first_seen": "s_137-2",
-      "estimated": true,
-      "previous_names": [],
-      "name": "langosch",
-      "role": "member"
-    },
-    "P2Y80G28R": {
-      "new": true,
-      "since": "s_137-1",
-      "first_seen": "s_136-4",
-      "estimated": true,
-      "previous_names": [],
-      "name": "Gfb1907",
-      "role": "member"
-    },
-    "LPGPRPRL8": {
-      "new": true,
-      "since": "s_136-2",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "name": "mourise",
-      "previous_names": [],
-      "role": "coLeader"
-    },
     "VLQ8YP99P": {
       "new": true,
       "since": "s_138-4",
@@ -389,71 +463,6 @@
       "estimated": true,
       "previous_names": [],
       "name": "Nico",
-      "role": "member"
-    },
-    "20G99LGGRU": {
-      "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "join_kind": "longstanding",
-      "name": "Mac",
-      "previous_names": [],
-      "role": "coLeader"
-    },
-    "J0V0UUYVG": {
-      "new": true,
-      "since": "s_136-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "name": "ck",
-      "previous_names": [],
-      "role": "elder"
-    },
-    "V2Y2RCRP0": {
-      "new": true,
-      "since": "s_138-3",
-      "first_seen": "s_138-2",
-      "estimated": true,
-      "previous_names": [],
-      "name": "mohannad",
-      "role": "member"
-    },
-    "V8JRUJR00": {
-      "new": true,
-      "since": "s_138-3",
-      "first_seen": "s_138-2",
-      "estimated": true,
-      "previous_names": [],
-      "name": "Donald.Duck",
-      "role": "member"
-    },
-    "200YPRQ8L8": {
-      "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "join_kind": "longstanding",
-      "name": "Horus",
-      "previous_names": [],
-      "role": "member"
-    },
-    "9YLQP99YY": {
-      "new": true,
-      "since": "s_138-4",
-      "first_seen": "s_138-3",
-      "estimated": true,
-      "previous_names": [],
-      "name": "Ich gib Bombe",
-      "role": "member"
-    },
-    "P2QUC9QPL": {
-      "new": true,
-      "since": "s_138-4",
-      "first_seen": "s_138-3",
-      "estimated": true,
-      "previous_names": [],
-      "name": "luke4di",
       "role": "member"
     },
     "9JGVP90J": {
