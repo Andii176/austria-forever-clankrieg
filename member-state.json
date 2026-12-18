@@ -1,6 +1,16 @@
 {
   "last_week": "s_139-1",
   "members": {
+    "J9U029LVC": {
+      "new": true,
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
+      "estimated": true,
+      "join_kind": "longstanding",
+      "name": "Talha",
+      "previous_names": [],
+      "role": "member"
+    },
     "VPLR8G9RV": {
       "new": true,
       "since": "s_134-3",
@@ -11,13 +21,14 @@
       "previous_names": [],
       "role": "coLeader"
     },
-    "V2Y2RCRP0": {
+    "L2PQC088U": {
       "new": true,
-      "since": "s_138-3",
-      "first_seen": "s_138-2",
+      "since": "s_134-3",
+      "first_seen": "s_136-3",
       "estimated": true,
+      "join_kind": "longstanding",
+      "name": "BP⚡️",
       "previous_names": [],
-      "name": "mohannad",
       "role": "member"
     },
     "2R8JGP88": {
@@ -29,6 +40,15 @@
       "previous_names": [],
       "role": "member"
     },
+    "V2Y2RCRP0": {
+      "new": true,
+      "since": "s_138-3",
+      "first_seen": "s_138-2",
+      "estimated": true,
+      "previous_names": [],
+      "name": "mohannad",
+      "role": "member"
+    },
     "8PJY0CYR8": {
       "new": true,
       "since": "s_138-2",
@@ -36,16 +56,6 @@
       "estimated": true,
       "previous_names": [],
       "name": "Colinokino",
-      "role": "member"
-    },
-    "L2PQC088U": {
-      "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "join_kind": "longstanding",
-      "name": "BP⚡️",
-      "previous_names": [],
       "role": "member"
     },
     "2J08GVQ20": {
@@ -197,16 +207,6 @@
       "name": "wolverine",
       "previous_names": [],
       "role": "elder"
-    },
-    "J9U029LVC": {
-      "new": true,
-      "since": "s_134-3",
-      "first_seen": "s_136-3",
-      "estimated": true,
-      "join_kind": "longstanding",
-      "name": "Talha",
-      "previous_names": [],
-      "role": "member"
     },
     "P92CRCG2J": {
       "new": true,
